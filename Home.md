@@ -1,6 +1,6 @@
 Welcome to the Calendar-Event- wiki!
 
-over write method renderFgSegs in fullCalendar for get date in listweek view
+**over write method renderFgSegs in fullCalendar for get date in listweek view**
 
 // returns list of foreground segs that were actually rendered
 	renderFgSegs: function(segs) {
