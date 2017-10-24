@@ -1,7 +1,7 @@
 Welcome to the Calendar-Event- wiki!
 
 **over write method renderFgSegs in fullCalendar for get date in listweek view**
-
+`
 // returns list of foreground segs that were actually rendered
 	renderFgSegs: function(segs) {
 		segs = this.renderFgSegEls(segs); // might filter away hidden events
@@ -15,3 +15,4 @@ Welcome to the Calendar-Event- wiki!
 		this.renderSegList(segs);
 		return segs;
 	},
+`
